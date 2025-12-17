@@ -10,5 +10,5 @@
     - Открыть приложение
     - Ошибка!
 - В Logcat сообщение об ошибке приложения (FATAL EXEPTION) и тип ошибки (TypeError)
-См. [логи]() или изображения:
-![FATAL EXEPTION]() ![TypeError]()
+См. [логи](https://drive.google.com/file/d/1FqYVCI92xEBk5_fbQXmRYWOx0tEX_AOq/view?usp=drive_link) или изображения:
+![FATAL EXEPTION](https://github.com/iDevorei/mobile_testing/blob/Logs-Logcat(Androin-Studio)/img/fatal_error_img_01.jpeg) ![TypeError](https://github.com/iDevorei/mobile_testing/blob/Logs-Logcat(Androin-Studio)/img/type_error_img_01.jpeg)
